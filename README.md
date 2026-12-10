@@ -39,7 +39,7 @@ Use Fix My Requirements on this spec. Work read-only.
 Read:
 https://github.com/GauravAlbal/fix-my-requirements/tree/main/fix-my-requirements
 
-Start with SKILL.md and follow its required references.
+Start with SKILL.md (load references/ or assets/ only if needed for edge cases or formal templates).
 
 Which requirements are actually load-bearing, which are over-specified
 or implementation choices, and where don't we have enough evidence to decide?
@@ -291,11 +291,10 @@ uvx --from skills-ref agentskills validate ./fix-my-requirements
 
 | File | Purpose |
 | --- | --- |
-| [`SKILL.md`](fix-my-requirements/SKILL.md) | Entry point and routing |
-| [`REQUIREMENT_LAW.md`](fix-my-requirements/REQUIREMENT_LAW.md) | Requirement and disposition law |
-| [`PROTOCOL.md`](fix-my-requirements/PROTOCOL.md) | Analysis procedure |
-| [`SIT.md`](fix-my-requirements/SIT.md) | Output contract |
-| [`RUN_PROMPT.md`](fix-my-requirements/RUN_PROMPT.md) | Standalone execution rules |
+| [`SKILL.md`](fix-my-requirements/SKILL.md) | Self-contained entry point, law, workflow, example, and routing |
+| [`references/REQUIREMENT_LAW.md`](fix-my-requirements/references/REQUIREMENT_LAW.md) | Authority taxonomy, `RELAX` witness standard, `MACHINE_CONSUMED` veto, and coupling rules |
+| [`references/PROTOCOL.md`](fix-my-requirements/references/PROTOCOL.md) | Per-phase YAML schemas and audit checklists for large multi-requirement specs |
+| [`assets/sitting-template.md`](fix-my-requirements/assets/sitting-template.md) | Formal `fix-my-requirements.sitting.v1` JSON/YAML and Markdown contract template |
 
 OMP users can symlink `fix-my-requirements/` into `~/.omp/agent/skills/`.
 
